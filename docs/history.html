@@ -3,82 +3,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="/assets/css/site.css" />
-    <meta charset="UTF-8" />
-    <title>HR4E History</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  <meta charset="UTF-8" />
+  <title>HR4E History</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 </head>
 <body>
 <header style="margin-bottom:2rem;">
-    {% include header.html %}
+  {% include header.html %}
 </header>
-
+<main>
 <section>
-    <h2>Origins and early work</h2>
-    <p>
-        Health Records for Everyone (HR4E) was founded in 2010 as a 501(c)(3) charitable organization,
-        inspired by clinicians working in overseas mobile clinics and relief settings, including Banda Aceh
-        after the tsunami and Haiti after the earthquake. As some of these groups transitioned into school
-        health assessments in resource-poor environments, it became clear that portable, structured
-        documentation was essential for understanding what had been accomplished and for planning follow-up care.
-    </p>
-
-    <p>
-        During this period, clinicians sometimes encountered paper-based health passports carried by patients,
-        especially in rural and low-resource settings such as mobile clinics in Malawi. These small booklets
-        served as the only longitudinal record patients possessed, allowing them to bring their medical
-        history from one encounter to the next. The idea was simple and powerful: the patient should be able
-        to carry their own health information. HR4E adopted this principle early, recognizing that an
-        electronic version could one day replace paper passports once mobile devices became widespread and
-        secure enough to support the concept.
-    </p>
-
-    <p>
-        Working with a small group of university students, HR4E built a prototype framework for an
-        electronic health passport (eHP) based on HL7 CCDs. This early system was adapted for school-based
-        health assessments, where it generated more than 1,700 structured documents during a 2011 deployment.
-        The prototype demonstrated that portable, patient-centered records could be created, returned, and
-        processed effectively, giving sponsoring organizations a clear view of the work accomplished and
-        laying the groundwork for the modern vault and eHP architecture used in hr4e-revisited.
-    </p>
-
+  <h2>Origins and early work</h2>
+  <p>Health Records for Everyone (HR4E) was founded in 2010 as a California nonprofit public benefit corporation and originally received recognition under section 501(c)(3). Its origins lay in the experiences of clinicians working in overseas mobile clinics and relief settings, including Banda Aceh after the tsunami and Haiti after the earthquake. School-health assessments in resource-poor settings also showed the importance of structured records for documenting work and planning follow-up.</p>
+  <p>Clinicians sometimes encountered paper health passports carried by patients, including in rural and low-resource settings such as Malawi. These small booklets could be the only longitudinal record available to a patient moving between providers. The central idea was simple: people should be able to carry and manage their own health information. HR4E envisioned an electronic Health Passport (eHP) building on that principle.</p>
 </section>
-
 <section>
-    <h2>Dormancy and continued technical work</h2>
-    <p>
-        Despite the successful pilot, the founding team was not able to sustain an open-source development
-        community around the prototype, and the organization gradually went dormant. The founder retired from
-        clinical practice but remained deeply involved in reporting and software development, focusing on
-        SQL-based analytics and data transformation.
-    </p>
-    <p>
-        Beginning in 2024, his work was transformed by the practical use of AI, which he began using daily
-        to craft and fine-tune SQL code and VBA routines to transform spreadsheet data alongside EHR-derived
-        extracts. This period laid much of the technical groundwork for a future revival of HR4E.
-    </p>
+  <h2>2011: A rural school-health demonstration in Africa</h2>
+  <p>Working with a small group of university students and other volunteer developers, the early HR4E effort produced a prototype electronic Health Passport framework based on HL7 CCD clinical documents. The developers collaborated informally with a clinical team of 24 U.S. volunteers conducting school-health assessments at a rural school in Africa.</p>
+  <p>The school was run by an independent overseas charity that regularly invited visiting medical teams to assist with local projects, including school-health assessments. The charity managed the setting and clinical program; the volunteer clinicians delivered healthcare services. The developers supported the health-information tools and documentation. HR4E did not operate the school or provide clinical care.</p>
+  <p>According to the founder's account, the work generated more than 1,700 structured clinical documents. The founder subsequently prepared and delivered a report based on the recorded data to the overseas host organization. No separate contemporaneous technical report or independently audited count of documents is presently available. The experience nevertheless informed HR4E's continuing emphasis on portable records, structured documentation, and cooperation with independent healthcare organizations.</p>
 </section>
-
 <section>
-    <h2>AI-driven revival and hr4e-revisited</h2>
-    <p>
-        In June 2026, the founder was inspired by a colleague who was using AI to help write code against
-        Epic via a live FHIR API, using a web-style stack with TypeScript, Vue, and Vuetify. Seeing how well
-        this approach worked, he adopted a similar pattern and, over the course of a few weeks, developed
-        prototypes of two components of the system he had long envisioned for HR4E.
-    </p>
-    <p>
-        Building on these prototypes, the founder is now working to create a suite of apps and tools that
-        can serve as an open-source foundation for HR4E: vaults, editors/viewers, extractors/loaders, and
-        related components that can be deployed in clinics, schools, and relief settings. In parallel, he is
-        exploring how to formally revive the charitable organization to support this renewed technical and
-        mission-driven work under the banner of hr4e-revisited.
-    </p>
+  <h2>Dormancy and continued technical work</h2>
+  <p>Although the early effort demonstrated the potential of portable electronic records, the founding team could not sustain an open-source development community, and HR4E gradually became dormant. The founder continued work personally in clinical reporting, SQL-based analytics, and data transformation; this later work should not be confused with operations of an active HR4E corporation.</p>
+  <p>Beginning in 2024, AI-assisted software tools became useful in the founder's work with SQL, VBA, and data transformations. These experiences contributed to renewed confidence that a practical electronic Health Passport could be built and maintained with limited resources.</p>
 </section>
-
+<section>
+  <h2>2026: Feasibility demonstration and renewed development</h2>
+  <p>In June 2026, the founder drew inspiration from a colleague using AI-assisted coding in a modern web-development environment. He began developing new HR4E software personally, building on the original patient-carried health-passport concept rather than restarting an active corporate program.</p>
+  <p>An initial feasibility implementation of approximately 30,000 lines of code was made public in the <a href="https://github.com/hr4e-revisited/studio-web">studio-web GitHub repository</a> and accompanied by the <a href="https://hr4e-revisited.github.io/">hr4e-revisited project website</a>. A separate, more extensive alpha implementation has since grown to approximately 80,000 lines of production code and 30,000 lines of test code, based on the founder's estimates. The alpha remains in development and testing and is intended for release in a second public repository when ready for evaluation.</p>
+  <p>The envisioned software suite includes patient-oriented vaults and eHPs, Editor/Viewer and Extractor/Loader tools, and supporting administrative and reporting components. The aim is to make adaptable, maintained software broadly available, especially to small, nonprofit, volunteer, and overseas healthcare organizations that may face substantial barriers to conventional EHR systems.</p>
+</section>
+<section>
+  <h2>The next chapter</h2>
+  <p>HR4E is pursuing revival of its California corporate standing and resolution of its federal tax-exempt status. The founder intends to contribute the existing HR4E software and related intellectual property to the revived nonprofit, subject to proper documentation and governance approval.</p>
+  <p>HR4E plans to distribute and maintain software under permissive MIT open-source licensing so that healthcare organizations, nonprofit or for-profit, in the United States or internationally, can download, configure, and modify it. Independent organizations will be responsible for clinical care and local operations. HR4E will focus on software, documentation, technical collaboration, and improvements made available to the public.</p>
+  <p>A future U.S. volunteer-organization pilot is being considered, but no prospective partner has yet been contacted and no new pilot is underway. This is a planned continuation of the early collaborative model, not a claim of a current clinical deployment.</p>
+</section>
+</main>
 <footer style="display:flex; align-items:center; margin-top:3rem; padding-top:1rem; border-top:1px solid #ddd; gap:0.75rem;">
-    {% include footer.html %}
+  {% include footer.html %}
 </footer>
-
 </body>
 </html>
