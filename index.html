@@ -7,89 +7,60 @@
   <meta charset="UTF-8" />
   <title>Health Records for Everyone (hr4e-revisited)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; margin: 2rem; max-width: 800px; }
-    h1, h2 { color: #1f4b99; }
-    nav a { margin-right: 1rem; }
-    footer { margin-top: 3rem; font-size: 0.85rem; color: #666; }
-  </style>
 </head>
 <body>
-
-  <header style="margin-bottom:2rem;">
-    {% include header.html %}
-  </header>
-
-  <section id="mission">
-    <h2>Mission</h2>
-    <p>
-      Health Records for Everyone (HR4E) was founded in 2010 as a 501(c)(3) charitable organization to make
-      longitudinal, portable electronic health records available to every person, regardless of geography or income.
-    </p>
-    <p>
-      hr4e-revisited is the 2026 relaunch of that vision, focused on practical tools: vaults, editors,
-      extractors, and billing tools that can be deployed in clinics, schools, and relief settings.
-      We are actively working on re-establishing the organization; meanwhile we are moving ahead with
-      development of these tools.
-    </p>
-    <p>
-      HR4E vaults also support personal electronic health passports (eHPs), a modern evolution of
-      paper health passports long used in by patients overseas as they get care by different providers
-      in different places. With today’s widespread mobile devices and secure biometric authentication,
-      eHPs finally make it practical for patients to carry their own portable, offline-first
-      health records between encounters while keeping a synchronized backup whenever connectivity
-      is available.
-    </p>
-  </section>
-
-  <section id="architecture">
-    <h2>Foundation architecture</h2>
-    <p>
-      The hr4e-revisited foundation layer includes:
-    </p>
-    <ul>
-      <li><strong>Vaults:</strong> portable, USB-friendly stores of HL7 CCD-format clinical documents.</li>
-      <li><strong>Editor/Viewer:</strong> platform-specific apps for editing or viewing clinical documents from those vaults.</li>
-      <li><strong>Extractor/Loader:</strong> tools to populate vaults from existing EHRs (Epic +/- others).</li>
-      <li><strong>Biller/Bookkeeper:</strong> simple tools to submit/record and track billing transactions for services documented in vaults; to serve as the infrastructure for billing operations and franchises.</li>
-      <li><strong>Analyzer/Reporter:</strong> low-overhead reporting tools for small clinics and franchisees against data recorded in vaults.</li>
-      <li><strong>Studio:</strong> a configurable web-based environment to access those tools with or without Internet access.</li>
-    </ul>
-    <p>
-      Technical documentation and open-source repos are hosted under the hr4e-revisited GitHub organization.
-    </p>
-  </section>
-
-  <section id="projects">
-    <h2>Projects and pilots</h2>
-    <ul>
-      <li>Rural school health assessment in developing countries.</li>
-      <li>Small +/- mobile clinics in resource-limited settings.</li>
-      <li>Efforts supporting care between non-Epic and Epic-based sites.</li>
-    </ul>
-    <p>
-      As pilots mature, each will have its own page describing context, partners, and technical flows.
-    </p>
-  </section>
-
-  <section id="contribute">
-    <h2>Contribute</h2>
-    <p>
-      Developers, clinicians, and organizations can participate by:
-    </p>
-    <ul>
-      <li>Contributing to open-source repos under <a href="https://github.com/hr4e-revisited">hr4e-revisited</a>.</li>
-      <li>Proposing new vault profiles or deployment scenarios.</li>
-      <li>Collaborating on pilots and research projects.</li>
-    </ul>
-    <p>
-      Formal contribution guidelines and governance documents will be published here as the foundation evolves.
-    </p>
-  </section>
-
-  <footer style="display:flex; align-items:center; margin-top:3rem; padding-top:1rem; border-top:1px solid #ddd; gap:0.75rem;">
-    {% include footer.html %}
-  </footer>
-
+<header style="margin-bottom:2rem;">
+  {% include header.html %}
+</header>
+<main>
+<section id="mission">
+  <h2>Mission</h2>
+  <p>Health Records for Everyone (HR4E) was founded in 2010 to advance the availability of patient-owned and managed, portable, electronic personal health records. Its electronic Health Passport (eHP) concept builds on the practical value of paper health passports carried by patients between encounters.</p>
+  <p>Small, volunteer, nonprofit, and resource-limited healthcare organizations, particularly those working overseas, can face substantial financial and technical barriers to obtaining and maintaining adaptable electronic health-record software. HR4E aims to help close that gap by developing and maintaining publicly available software that organizations can download, configure, and modify for their needs.</p>
+  <p>The intended software license is the permissive MIT open-source license. HR4E's model welcomes nonprofit and for-profit implementing organizations in the United States and internationally. We expect smaller and under-resourced organizations and their patients to benefit particularly from open availability, while making the software available on broadly equal terms.</p>
+  <p>HR4E develops health-information software; it does not operate clinics or deliver healthcare. Independent organizations using the software remain responsible for clinical services, staffing, patient care, and applicable clinical and privacy requirements.</p>
+  <p>HR4E originally received federal recognition under section 501(c)(3). Following an extended period of dormancy, work is underway to restore the California corporation to good standing and resolve its current federal exemption status. Current development has been undertaken personally by the founder in anticipation of transferring appropriate software and other intellectual property to the revived nonprofit.</p>
+</section>
+<section id="approach">
+  <h2>Our approach</h2>
+  <p>The eHP is intended to help individuals carry and manage useful health information across otherwise disconnected encounters. Offline-first operation, portable storage, patient authorization, and secure synchronization when connectivity is available are central design goals. These are goals for development and validation, not claims that every feature is currently ready for clinical use.</p>
+  <p>HR4E plans to collaborate with independent healthcare organizations on configuration, documentation, testing, and software improvements. This follows an early experience in 2011 when volunteer developers informally supported school-health assessments conducted by an independent clinical team at a rural school in Africa. The overseas host charity managed the school and invited visiting medical teams to assist with local projects, including health assessments. HR4E did not operate the school or provide clinical care.</p>
+</section>
+<section id="architecture">
+  <h2>Foundation architecture</h2>
+  <p>The hr4e-revisited architecture includes components at different stages of development and planning:</p>
+  <ul>
+    <li><strong>Vaults:</strong> portable, offline-friendly collections of structured clinical documents, with HL7 CCD-based records as a foundation.</li>
+    <li><strong>Editor/Viewer:</strong> tools to create, review, and update authorized health-record content.</li>
+    <li><strong>Extractor/Loader:</strong> tools intended to transform information from existing EHR exports into the eHP document model.</li>
+    <li><strong>Biller/Bookkeeper:</strong> a planned supporting administrative module for documenting and tracking financial transactions where needed by an implementing organization.</li>
+    <li><strong>Analyst/Reporter:</strong> planned lightweight reporting and analysis tools for authorized users.</li>
+    <li><strong>Studio:</strong> a configurable interface for using the tools with intermittent or absent Internet access.</li>
+  </ul>
+  <p>Public source code and technical documentation are hosted through the <a href="https://github.com/hr4e-revisited">hr4e-revisited GitHub organization</a>. The <a href="https://github.com/hr4e-revisited/studio-web">initial feasibility repository</a> is public. A more comprehensive alpha implementation is in development and testing and is planned for publication in a separate repository when ready for pilot evaluation.</p>
+</section>
+<section id="projects">
+  <h2>Potential applications and pilot settings</h2>
+  <ul>
+    <li>School-health assessments and follow-up documentation in resource-limited settings.</li>
+    <li>Small, volunteer, and mobile healthcare organizations.</li>
+    <li>Continuity of information across healthcare sites using different record systems.</li>
+  </ul>
+  <p>HR4E hopes to work with an independent U.S. volunteer healthcare organization to evaluate the alpha software. No such organization has yet been contacted or selected, and no pilot is underway. Any partner would download and configure the software for its own workflows and remain responsible for healthcare delivery and local deployment decisions.</p>
+</section>
+<section id="contribute">
+  <h2>Contribute</h2>
+  <p>Developers, clinicians, informaticians, and healthcare organizations can help by:</p>
+  <ul>
+    <li>Reviewing and contributing to public repositories under <a href="https://github.com/hr4e-revisited">hr4e-revisited</a>.</li>
+    <li>Suggesting record profiles, documentation improvements, and deployment scenarios.</li>
+    <li>Participating in future technical evaluation and independently managed pilots.</li>
+  </ul>
+  <p>Contribution guidelines, software governance, and further licensing documentation will be published as the foundation develops. The nonprofit's current eligibility to receive tax-deductible gifts should not be assumed until reinstatement or verification is complete.</p>
+</section>
+</main>
+<footer style="display:flex; align-items:center; margin-top:3rem; padding-top:1rem; border-top:1px solid #ddd; gap:0.75rem;">
+  {% include footer.html %}
+</footer>
 </body>
 </html>
